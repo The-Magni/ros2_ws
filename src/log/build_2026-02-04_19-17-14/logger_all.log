@@ -1,0 +1,118 @@
+[0.124s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.124s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x76bdc54183e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x76bdc553c7d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x76bdc553c7d0>>)
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.161s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/quanganh/ros2_ws/src'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extension 'ignore'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extension 'ignore_ament_install'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extensions ['colcon_pkg']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extension 'colcon_pkg'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extensions ['colcon_meta']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extension 'colcon_meta'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extensions ['ros']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(lidar_pubsub) by extension 'ros'
+[0.188s] DEBUG:colcon.colcon_core.package_identification:Package 'lidar_pubsub' with type 'ros.ament_cmake' and name 'lidar_pubsub'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'lidar_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'lidar_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/quanganh/ros2_ws/src/install/lidar_pubsub', 'merge_install': False, 'path': '/home/quanganh/ros2_ws/src/lidar_pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.205s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.206s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.206s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/quanganh/ros2_ws/src/lidar_pubsub' with build type 'ament_cmake'
+[0.207s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/quanganh/ros2_ws/src/lidar_pubsub'
+[0.211s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.211s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/quanganh/ros2_ws/src/lidar_pubsub -DCMAKE_INSTALL_PREFIX=/home/quanganh/ros2_ws/src/install/lidar_pubsub
+[1.304s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/quanganh/ros2_ws/src/lidar_pubsub -DCMAKE_INSTALL_PREFIX=/home/quanganh/ros2_ws/src/install/lidar_pubsub
+[1.306s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/quanganh/ros2_ws/src/build/lidar_pubsub -- -j8 -l8
+[11.488s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/quanganh/ros2_ws/src/build/lidar_pubsub -- -j8 -l8
+[11.500s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/quanganh/ros2_ws/src/build/lidar_pubsub
+[11.535s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_pubsub)
+[11.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/quanganh/ros2_ws/src/build/lidar_pubsub
+[11.538s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub' for CMake module files
+[11.538s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub' for CMake config files
+[11.539s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_pubsub', 'cmake_prefix_path')
+[11.539s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/hook/cmake_prefix_path.dsv'
+[11.540s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/hook/cmake_prefix_path.sh'
+[11.540s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib'
+[11.541s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/bin'
+[11.541s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/pkgconfig/lidar_pubsub.pc'
+[11.543s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/python3.12/site-packages'
+[11.543s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/bin'
+[11.544s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.dsv'
+[11.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.sh'
+[11.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.bash'
+[11.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.zsh'
+[11.546s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/colcon-core/packages/lidar_pubsub)
+[11.547s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar_pubsub)
+[11.547s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub' for CMake module files
+[11.547s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub' for CMake config files
+[11.548s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar_pubsub', 'cmake_prefix_path')
+[11.548s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/hook/cmake_prefix_path.dsv'
+[11.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/hook/cmake_prefix_path.sh'
+[11.549s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib'
+[11.549s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/bin'
+[11.549s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/pkgconfig/lidar_pubsub.pc'
+[11.549s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/python3.12/site-packages'
+[11.550s] Level 1:colcon.colcon_core.environment:checking '/home/quanganh/ros2_ws/src/install/lidar_pubsub/bin'
+[11.550s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.dsv'
+[11.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.sh'
+[11.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.bash'
+[11.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.zsh'
+[11.552s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/colcon-core/packages/lidar_pubsub)
+[11.552s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[11.552s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[11.553s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[11.553s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[11.578s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[11.578s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.578s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.578s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.579s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[11.580s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.581s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/quanganh/ros2_ws/src/install/local_setup.sh'
+[11.582s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/quanganh/ros2_ws/src/install/_local_setup_util_sh.py'
+[11.583s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/quanganh/ros2_ws/src/install/setup.sh'
+[11.584s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/quanganh/ros2_ws/src/install/local_setup.bash'
+[11.585s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/quanganh/ros2_ws/src/install/setup.bash'
+[11.586s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/quanganh/ros2_ws/src/install/local_setup.zsh'
+[11.587s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/quanganh/ros2_ws/src/install/setup.zsh'

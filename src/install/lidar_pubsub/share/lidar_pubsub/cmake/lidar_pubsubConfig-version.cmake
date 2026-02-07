@@ -1,0 +1,1 @@
+/home/quanganh/ros2_ws/src/build/lidar_pubsub/ament_cmake_core/lidar_pubsubConfig-version.cmake

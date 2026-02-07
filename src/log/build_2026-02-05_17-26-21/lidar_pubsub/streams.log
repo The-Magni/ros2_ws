@@ -1,0 +1,48 @@
+[0.077s] Invoking command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/quanganh/ros2_ws/src/build/lidar_pubsub -- -j8 -l8
+[0.549s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.238s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.315s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.524s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.546s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.582s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.623s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.916s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.927s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.577s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.185s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.269s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[3.468s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.789s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.789s] -- Configured cppcheck include dirs: 
+[3.790s] -- Configured cppcheck exclude dirs and/or files: 
+[3.793s] -- Added test 'lint_cmake' to check CMake code style
+[3.798s] -- Added test 'uncrustify' to check C / C++ code style
+[3.798s] -- Configured uncrustify additional arguments: 
+[3.800s] -- Added test 'xmllint' to check XML markup files
+[3.806s] -- Configuring done (3.3s)
+[3.865s] -- Generating done (0.0s)
+[3.882s] -- Build files have been written to: /home/quanganh/ros2_ws/src/build/lidar_pubsub
+[4.026s] [ 50%] [32mBuilding CXX object CMakeFiles/lidar_pubsub.dir/src/lidar_pubsub.cc.o[0m
+[29.414s] [100%] [32m[1mLinking CXX executable lidar_pubsub[0m
+[30.864s] [100%] Built target lidar_pubsub
+[30.927s] Invoked command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/quanganh/ros2_ws/src/build/lidar_pubsub -- -j8 -l8
+[30.979s] Invoking command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/quanganh/ros2_ws/src/build/lidar_pubsub
+[31.024s] -- Install configuration: ""
+[31.026s] -- Execute custom install script
+[31.029s] -- Symlinking: /home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/lidar_pubsub/lidar_pubsub
+[31.090s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/package_run_dependencies/lidar_pubsub
+[31.094s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/parent_prefix_path/lidar_pubsub
+[31.098s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/ament_prefix_path.sh
+[31.101s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/ament_prefix_path.dsv
+[31.103s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/path.sh
+[31.104s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/path.dsv
+[31.111s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.bash
+[31.113s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.sh
+[31.114s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.zsh
+[31.115s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.dsv
+[31.123s] -- Symlinking: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.dsv
+[31.188s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/packages/lidar_pubsub
+[31.189s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/cmake/lidar_pubsubConfig.cmake
+[31.191s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/cmake/lidar_pubsubConfig-version.cmake
+[31.193s] -- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.xml
+[31.205s] Invoked command in '/home/quanganh/ros2_ws/src/build/lidar_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/quanganh/ros2_ws/src/build/lidar_pubsub

@@ -1,0 +1,171 @@
+[0.000000] (-) TimerEvent: {}
+[0.001918] (lidar_pubsub) JobQueued: {'identifier': 'lidar_pubsub', 'dependencies': OrderedDict()}
+[0.001996] (lidar_pubsub) JobStarted: {'identifier': 'lidar_pubsub'}
+[0.012431] (lidar_pubsub) JobProgress: {'identifier': 'lidar_pubsub', 'progress': 'cmake'}
+[0.013803] (lidar_pubsub) Command: {'cmd': ['/usr/bin/cmake', '/home/quanganh/ros2_ws/src/lidar_pubsub', '-DCMAKE_INSTALL_PREFIX=/home/quanganh/ros2_ws/src/install/lidar_pubsub'], 'cwd': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'quanganh', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{51855cb2-8cce-5362-8f54-464b92b32386}', 'HOME': '/home/quanganh', 'OLDPWD': '/home/quanganh', 'NVM_BIN': '/home/quanganh/.nvm/versions/node/v24.5.0/bin', 'NVM_INC': '/home/quanganh/.nvm/versions/node/v24.5.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GRADLE_HOME': '/home/quanganh/.sdkman/candidates/gradle/current', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'NVM_DIR': '/home/quanganh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'quanganh', 'NAME': 'Admin', 'WSL_INTEROP': '/run/WSL/681_interop', 'SDKMAN_CANDIDATES_API': 'https://api.sdkman.io/2', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/quanganh/.sdkman/candidates/springboot/current/bin:/home/quanganh/.sdkman/candidates/gradle/current/bin:/home/quanganh/android/emulator:/home/quanganh/android/platform-tools:/home/quanganh/android/cmdline-tools/latest/bin:/home/quanganh/.nvm/versions/node/v24.5.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/Admin/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/Admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Admin/AppData/Local/Programs/Zed/bin', 'SDKMAN_CANDIDATES_DIR': '/home/quanganh/.sdkman/candidates', 'WT_SESSION': '1b236547-51bc-4274-ad7f-ac2c8c5236b6', 'SDKMAN_BROKER_API': 'https://broker.sdkman.io', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SDKMAN_DIR': '/home/quanganh/.sdkman', 'SDKMAN_PLATFORM': 'linuxx64', 'AMENT_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install/lidar_pubsub:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'TURTLEBOT3_MODEL': 'waffle', 'ANDROID_HOME': '/home/quanganh/android', 'NVM_CD_FLAGS': '', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'SPRINGBOOT_HOME': '/home/quanganh/.sdkman/candidates/springboot/current', 'CMAKE_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install/lidar_pubsub:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}), 'shell': False}
+[0.032509] (lidar_pubsub) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099799] (-) TimerEvent: {}
+[0.200269] (-) TimerEvent: {}
+[0.259724] (lidar_pubsub) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.266626] (lidar_pubsub) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.300371] (-) TimerEvent: {}
+[0.364308] (lidar_pubsub) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.373189] (lidar_pubsub) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.385182] (lidar_pubsub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.399426] (lidar_pubsub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.400490] (-) TimerEvent: {}
+[0.494676] (lidar_pubsub) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.496221] (lidar_pubsub) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500831] (-) TimerEvent: {}
+[0.601977] (-) TimerEvent: {}
+[0.703403] (-) TimerEvent: {}
+[0.804196] (-) TimerEvent: {}
+[0.818219] (lidar_pubsub) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.904397] (-) TimerEvent: {}
+[0.936192] (lidar_pubsub) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.952739] (lidar_pubsub) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.004551] (-) TimerEvent: {}
+[1.058122] (lidar_pubsub) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.058394] (lidar_pubsub) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.058480] (lidar_pubsub) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.059057] (lidar_pubsub) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.060127] (lidar_pubsub) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.060309] (lidar_pubsub) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.060563] (lidar_pubsub) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.062847] (lidar_pubsub) StdoutLine: {'line': b'-- Configuring done (1.0s)\n'}
+[1.083042] (lidar_pubsub) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.088688] (lidar_pubsub) StdoutLine: {'line': b'-- Build files have been written to: /home/quanganh/ros2_ws/src/build/lidar_pubsub\n'}
+[1.097338] (lidar_pubsub) CommandEnded: {'returncode': 0}
+[1.098329] (lidar_pubsub) JobProgress: {'identifier': 'lidar_pubsub', 'progress': 'build'}
+[1.099207] (lidar_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/quanganh/ros2_ws/src/build/lidar_pubsub', '--', '-j8', '-l8'], 'cwd': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'quanganh', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{51855cb2-8cce-5362-8f54-464b92b32386}', 'HOME': '/home/quanganh', 'OLDPWD': '/home/quanganh', 'NVM_BIN': '/home/quanganh/.nvm/versions/node/v24.5.0/bin', 'NVM_INC': '/home/quanganh/.nvm/versions/node/v24.5.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GRADLE_HOME': '/home/quanganh/.sdkman/candidates/gradle/current', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'NVM_DIR': '/home/quanganh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'quanganh', 'NAME': 'Admin', 'WSL_INTEROP': '/run/WSL/681_interop', 'SDKMAN_CANDIDATES_API': 'https://api.sdkman.io/2', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/quanganh/.sdkman/candidates/springboot/current/bin:/home/quanganh/.sdkman/candidates/gradle/current/bin:/home/quanganh/android/emulator:/home/quanganh/android/platform-tools:/home/quanganh/android/cmdline-tools/latest/bin:/home/quanganh/.nvm/versions/node/v24.5.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/Admin/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/Admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Admin/AppData/Local/Programs/Zed/bin', 'SDKMAN_CANDIDATES_DIR': '/home/quanganh/.sdkman/candidates', 'WT_SESSION': '1b236547-51bc-4274-ad7f-ac2c8c5236b6', 'SDKMAN_BROKER_API': 'https://broker.sdkman.io', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SDKMAN_DIR': '/home/quanganh/.sdkman', 'SDKMAN_PLATFORM': 'linuxx64', 'AMENT_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install/lidar_pubsub:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'TURTLEBOT3_MODEL': 'waffle', 'ANDROID_HOME': '/home/quanganh/android', 'NVM_CD_FLAGS': '', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'SPRINGBOOT_HOME': '/home/quanganh/.sdkman/candidates/springboot/current', 'CMAKE_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install/lidar_pubsub:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}), 'shell': False}
+[1.104737] (-) TimerEvent: {}
+[1.163422] (lidar_pubsub) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/lidar_sub.dir/src/lidar_sub.cc.o\x1b[0m\n'}
+[1.174694] (lidar_pubsub) StdoutLine: {'line': b'[ 75%] Built target lidar_pub\n'}
+[1.204875] (-) TimerEvent: {}
+[1.305945] (-) TimerEvent: {}
+[1.406950] (-) TimerEvent: {}
+[1.507466] (-) TimerEvent: {}
+[1.608579] (-) TimerEvent: {}
+[1.709015] (-) TimerEvent: {}
+[1.809537] (-) TimerEvent: {}
+[1.910159] (-) TimerEvent: {}
+[2.010640] (-) TimerEvent: {}
+[2.111027] (-) TimerEvent: {}
+[2.212086] (-) TimerEvent: {}
+[2.314163] (-) TimerEvent: {}
+[2.414547] (-) TimerEvent: {}
+[2.515011] (-) TimerEvent: {}
+[2.615536] (-) TimerEvent: {}
+[2.715986] (-) TimerEvent: {}
+[2.816444] (-) TimerEvent: {}
+[2.917002] (-) TimerEvent: {}
+[3.017487] (-) TimerEvent: {}
+[3.118200] (-) TimerEvent: {}
+[3.218593] (-) TimerEvent: {}
+[3.319090] (-) TimerEvent: {}
+[3.419742] (-) TimerEvent: {}
+[3.520506] (-) TimerEvent: {}
+[3.621101] (-) TimerEvent: {}
+[3.721550] (-) TimerEvent: {}
+[3.822025] (-) TimerEvent: {}
+[3.922461] (-) TimerEvent: {}
+[4.023441] (-) TimerEvent: {}
+[4.124380] (-) TimerEvent: {}
+[4.225178] (-) TimerEvent: {}
+[4.325779] (-) TimerEvent: {}
+[4.426297] (-) TimerEvent: {}
+[4.527054] (-) TimerEvent: {}
+[4.627804] (-) TimerEvent: {}
+[4.728745] (-) TimerEvent: {}
+[4.829285] (-) TimerEvent: {}
+[4.929807] (-) TimerEvent: {}
+[5.030317] (-) TimerEvent: {}
+[5.130871] (-) TimerEvent: {}
+[5.231320] (-) TimerEvent: {}
+[5.331739] (-) TimerEvent: {}
+[5.432160] (-) TimerEvent: {}
+[5.532686] (-) TimerEvent: {}
+[5.633166] (-) TimerEvent: {}
+[5.733683] (-) TimerEvent: {}
+[5.834205] (-) TimerEvent: {}
+[5.934685] (-) TimerEvent: {}
+[6.035154] (-) TimerEvent: {}
+[6.135658] (-) TimerEvent: {}
+[6.236072] (-) TimerEvent: {}
+[6.336478] (-) TimerEvent: {}
+[6.437009] (-) TimerEvent: {}
+[6.537478] (-) TimerEvent: {}
+[6.637996] (-) TimerEvent: {}
+[6.738375] (-) TimerEvent: {}
+[6.838775] (-) TimerEvent: {}
+[6.939579] (-) TimerEvent: {}
+[7.040230] (-) TimerEvent: {}
+[7.141940] (-) TimerEvent: {}
+[7.242492] (-) TimerEvent: {}
+[7.343117] (-) TimerEvent: {}
+[7.443631] (-) TimerEvent: {}
+[7.544157] (-) TimerEvent: {}
+[7.644743] (-) TimerEvent: {}
+[7.745335] (-) TimerEvent: {}
+[7.846453] (-) TimerEvent: {}
+[7.947605] (-) TimerEvent: {}
+[8.048010] (-) TimerEvent: {}
+[8.148554] (-) TimerEvent: {}
+[8.249339] (-) TimerEvent: {}
+[8.349972] (-) TimerEvent: {}
+[8.450368] (-) TimerEvent: {}
+[8.550779] (-) TimerEvent: {}
+[8.651177] (-) TimerEvent: {}
+[8.751658] (-) TimerEvent: {}
+[8.852176] (-) TimerEvent: {}
+[8.952791] (-) TimerEvent: {}
+[9.053304] (-) TimerEvent: {}
+[9.154062] (-) TimerEvent: {}
+[9.255721] (-) TimerEvent: {}
+[9.356512] (-) TimerEvent: {}
+[9.457066] (-) TimerEvent: {}
+[9.557568] (-) TimerEvent: {}
+[9.658069] (-) TimerEvent: {}
+[9.758524] (-) TimerEvent: {}
+[9.858992] (-) TimerEvent: {}
+[9.959530] (-) TimerEvent: {}
+[10.060018] (-) TimerEvent: {}
+[10.160556] (-) TimerEvent: {}
+[10.261105] (-) TimerEvent: {}
+[10.361650] (-) TimerEvent: {}
+[10.465317] (-) TimerEvent: {}
+[10.565886] (-) TimerEvent: {}
+[10.666360] (-) TimerEvent: {}
+[10.766876] (-) TimerEvent: {}
+[10.867360] (-) TimerEvent: {}
+[10.955771] (lidar_pubsub) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable lidar_sub\x1b[0m\n'}
+[10.967512] (-) TimerEvent: {}
+[11.067939] (-) TimerEvent: {}
+[11.168388] (-) TimerEvent: {}
+[11.266655] (lidar_pubsub) StdoutLine: {'line': b'[100%] Built target lidar_sub\n'}
+[11.268555] (-) TimerEvent: {}
+[11.281048] (lidar_pubsub) CommandEnded: {'returncode': 0}
+[11.282197] (lidar_pubsub) JobProgress: {'identifier': 'lidar_pubsub', 'progress': 'install'}
+[11.293496] (lidar_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/quanganh/ros2_ws/src/build/lidar_pubsub'], 'cwd': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'quanganh', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'WT_PROFILE_ID': '{51855cb2-8cce-5362-8f54-464b92b32386}', 'HOME': '/home/quanganh', 'OLDPWD': '/home/quanganh', 'NVM_BIN': '/home/quanganh/.nvm/versions/node/v24.5.0/bin', 'NVM_INC': '/home/quanganh/.nvm/versions/node/v24.5.0/include/node', 'ROS_PYTHON_VERSION': '3', 'GRADLE_HOME': '/home/quanganh/.sdkman/candidates/gradle/current', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'NVM_DIR': '/home/quanganh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'quanganh', 'NAME': 'Admin', 'WSL_INTEROP': '/run/WSL/681_interop', 'SDKMAN_CANDIDATES_API': 'https://api.sdkman.io/2', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/quanganh/.sdkman/candidates/springboot/current/bin:/home/quanganh/.sdkman/candidates/gradle/current/bin:/home/quanganh/android/emulator:/home/quanganh/android/platform-tools:/home/quanganh/android/cmdline-tools/latest/bin:/home/quanganh/.nvm/versions/node/v24.5.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/Admin/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/Admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Admin/AppData/Local/Programs/Zed/bin', 'SDKMAN_CANDIDATES_DIR': '/home/quanganh/.sdkman/candidates', 'WT_SESSION': '1b236547-51bc-4274-ad7f-ac2c8c5236b6', 'SDKMAN_BROKER_API': 'https://broker.sdkman.io', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SDKMAN_DIR': '/home/quanganh/.sdkman', 'SDKMAN_PLATFORM': 'linuxx64', 'AMENT_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install/lidar_pubsub:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/quanganh/ros2_ws/src/build/lidar_pubsub', 'TURTLEBOT3_MODEL': 'waffle', 'ANDROID_HOME': '/home/quanganh/android', 'NVM_CD_FLAGS': '', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'SPRINGBOOT_HOME': '/home/quanganh/.sdkman/candidates/springboot/current', 'CMAKE_PREFIX_PATH': '/home/quanganh/ros2_ws/src/install/lidar_pubsub:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}), 'shell': False}
+[11.303319] (lidar_pubsub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.303893] (lidar_pubsub) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[11.304310] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/lidar_pubsub/lidar_pub\n'}
+[11.304567] (lidar_pubsub) StdoutLine: {'line': b'-- Symlinking: /home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/lidar_pubsub/lidar_sub\n'}
+[11.314592] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/package_run_dependencies/lidar_pubsub\n'}
+[11.315083] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/parent_prefix_path/lidar_pubsub\n'}
+[11.315216] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/ament_prefix_path.sh\n'}
+[11.315457] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/ament_prefix_path.dsv\n'}
+[11.315764] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/path.sh\n'}
+[11.315907] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/path.dsv\n'}
+[11.316190] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.bash\n'}
+[11.316331] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.sh\n'}
+[11.316698] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.zsh\n'}
+[11.316834] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.dsv\n'}
+[11.316912] (lidar_pubsub) StdoutLine: {'line': b'-- Symlinking: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.dsv\n'}
+[11.326965] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/packages/lidar_pubsub\n'}
+[11.327298] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/cmake/lidar_pubsubConfig.cmake\n'}
+[11.327604] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/cmake/lidar_pubsubConfig-version.cmake\n'}
+[11.327737] (lidar_pubsub) StdoutLine: {'line': b'-- Up-to-date symlink: /home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.xml\n'}
+[11.329609] (lidar_pubsub) CommandEnded: {'returncode': 0}
+[11.346027] (lidar_pubsub) JobEnded: {'identifier': 'lidar_pubsub', 'rc': 0}
+[11.347441] (-) EventReactorShutdown: {}

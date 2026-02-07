@@ -1,0 +1,16 @@
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/lib/lidar_pubsub/lidar_pubsub
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/package_run_dependencies/lidar_pubsub
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/parent_prefix_path/lidar_pubsub
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/ament_prefix_path.sh
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/ament_prefix_path.dsv
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/path.sh
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/environment/path.dsv
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.bash
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.sh
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.zsh
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/local_setup.dsv
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.dsv
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/ament_index/resource_index/packages/lidar_pubsub
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/cmake/lidar_pubsubConfig.cmake
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/cmake/lidar_pubsubConfig-version.cmake
+/home/quanganh/ros2_ws/src/install/lidar_pubsub/share/lidar_pubsub/package.xml

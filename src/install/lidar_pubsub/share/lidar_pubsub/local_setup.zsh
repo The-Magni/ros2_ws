@@ -1,0 +1,1 @@
+/home/quanganh/ros2_ws/src/build/lidar_pubsub/ament_cmake_environment_hooks/local_setup.zsh
